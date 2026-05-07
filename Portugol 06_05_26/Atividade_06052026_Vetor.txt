@@ -1,0 +1,6 @@
+Crie um vetor que guarde seu nome completo, e depois só mostre as iniciais do seu nome.
+Crie um vetor que receba 5 valores, e calcule o valor total
+Crie um vetor que receba dez valores, e mostre quais são os valores pares digitados.
+Crie um vetor que receba notas de quatro bimestre, calcule a média, se for >=7 aprovado, se >=5 e <7 recuperação, e menor que < 5 reprovado.
+Crie um vetor que receba 10 valores e guarde em outro vetor em ordem crescente
+Crie um vetor A que receba 5 números, e Vetor B que receba 5 números e multiplique A X B e guarde no Vetor C
